@@ -13,4 +13,4 @@ Uku Hannes Arismaa -
 
 Kevin Kekki - 
 
-Lemmo Lavonen - 
+Lemmo Lavonen - Selgituste leht. Õppisin, et veebilehte on vahest raske nii käituma panna, kui sooviks.
