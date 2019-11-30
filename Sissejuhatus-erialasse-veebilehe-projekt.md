@@ -14,3 +14,6 @@ Uku Hannes Arismaa -
 Kevin Kekki - 
 
 Lemmo Lavonen - Selgituste leht. Õppisin, et veebilehte on vahest raske nii käituma panna, kui sooviks.
+
+## Ületatud raskused
+no challenges were conquered during the development of this project :(
