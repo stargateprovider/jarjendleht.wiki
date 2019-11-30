@@ -9,6 +9,8 @@ Kui tekib soov saada natuke sügavam arusaam loogikaahelate olemusest, siis sell
 Kui põhilehel jääb midagi arusaamatuks, leiad loodetavasti küsimusele vastuse sellelt lehelt.
 
 ## Tiimist
-Uku Hannes Arismaa
-Kevin Kekki
-Lemmo Lavonen
+Uku Hannes Arismaa - 
+
+Kevin Kekki - 
+
+Lemmo Lavonen - 
