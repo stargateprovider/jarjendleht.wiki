@@ -9,11 +9,11 @@ Kui tekib soov saada natuke sügavam arusaam loogikaahelate olemusest, siis sell
 Kui põhilehel jääb midagi arusaamatuks, leiad loodetavasti küsimusele vastuse sellelt lehelt.
 
 ## Tiimist
-Uku Hannes Arismaa - Leht "Teemakohane videoloeng", põhilehel loogikaelementide joontega ühendamine. Õppisin, et div, see on vägi. Raskeks osutus erinevatest andmestruktuuridest andmete kätte saamine.
-
+Uku Hannes Arismaa - Leht "Teemakohane videoloeng", põhilehel loogikaelementide joontega ühendamine. Õppisin, et div, see on vägi. 
 Kevin Kekki - 
 
 Lemmo Lavonen - Selgituste leht. Õppisin, et veebilehte on vahest raske nii käituma panna, kui sooviks.
 
 ## Ületatud raskused
-no challenges were conquered during the development of this project :(
+Raskeks osutus erinevatest andmestruktuuridest andmete kätte saamine.
+(no challenges were conquered during the development of this project :()
