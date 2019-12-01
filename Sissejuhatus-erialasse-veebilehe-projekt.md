@@ -17,4 +17,7 @@ Lemmo Lavonen - Selgituste leht, paintis elementide png-d, põhilehel loogikaahe
 Üldiselt, huvitav oli õppida, kuidas erinevad, kuid omavahel seotud elemendid lehe tööle panevad (s.t. lood html-is mingi elemendi, kujundad seda css-is ja siis lisad js-is funktsionaalsuse).
 ## Ületatud raskused
 U: Raskeks osutus erinevatest andmestruktuuridest andmete kätte saamine.
+
 L: Isegi kui ma teadsin, mida ma saavutada tahan, oli seda raske oma peas html elementide või js objektidega manipuleerimiseks ümber tõlgendada.
+
+K: *Only sigh leaves his lips, which gets lost in the icy wind caressing his cheeks. Staring into the distance, there's a pained looked in his eyes.*
