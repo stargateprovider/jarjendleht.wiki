@@ -11,7 +11,7 @@ Kui põhilehel jääb midagi arusaamatuks, leiad loodetavasti küsimusele vastus
 ## Tiimist
 Uku Hannes Arismaa - Leht "Teemakohane videoloeng", põhilehel loogikaelementide joontega ühendamine. Õppisin, et div, see on vägi.
 
-Kevin Kekki - JavaScript rockstar. The promised one. Saviour of, at the very least, this project. Claims not to wield divine powers himself, but simply control that which does. Likes wierd fruit.
+Kevin Kekki - Koduleht, loogikaelementide sisendite sidumise ja elementide ringiliigutamise loogika, kontekstmenüü funktsioonid.
 
 Lemmo Lavonen - Selgituste leht, paintis elementide png-d, põhilehel loogikaahela väärtustamise funktsionaalsus. JS on mulle uus, see võttis silme eest kirjuks. Õppisin, et minu rada front end developerini saab olema väga konarlik. Ehk peaks back endile keskenduma.
 Üldiselt, huvitav oli õppida, kuidas erinevad, kuid omavahel seotud elemendid lehe tööle panevad (s.t. lood html-is mingi elemendi, kujundad seda css-is ja siis lisad js-is funktsionaalsuse).
@@ -20,4 +20,4 @@ U: Raskeks osutus erinevatest andmestruktuuridest andmete kätte saamine.
 
 L: Isegi kui ma teadsin, mida ma saavutada tahan, oli seda raske oma peas html elementide või js objektidega manipuleerimiseks ümber tõlgendada.
 
-K: *Only sigh leaves his lips, which gets lost in the icy wind caressing his cheeks. Staring into the distance, there's a pained looked in his eyes.*
+K: Ühtse stiili ja andmestruktuuride kasutamine ning hoidmine oli kohati keeruline. Erineva stiili tõttu oli raskem koodi hallata ja debuggida. Muuhulgas oleks ilmselt algusest peale pidanud rohkem HTML canvas elementi kasutama. Git-i kasutamine sai selgemaks.
