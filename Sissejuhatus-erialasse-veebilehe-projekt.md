@@ -9,11 +9,11 @@ Kui tekib soov saada natuke sügavam arusaam loogikaahelate olemusest, siis sell
 Kui põhilehel jääb midagi arusaamatuks, leiad loodetavasti küsimusele vastuse sellelt lehelt.
 
 ## Tiimist
-Uku Hannes Arismaa - Leht "Teemakohane videoloeng", põhilehel loogikaelementide joontega ühendamine. Õppisin, et div, see on vägi.
+Uku Hannes Arismaa (kiistata) - Leht "Teemakohane videoloeng", põhilehel loogikaelementide joontega ühendamine. Õppisin, et div, see on vägi.
 
-Kevin Kekki - Koduleht, loogikaelementide sisendite sidumise ja elementide ringiliigutamise loogika, kontekstmenüü funktsioonid.
+Kevin Kekki (stargateprovider) - Koduleht, loogikaelementide sisendite sidumise ja elementide ringiliigutamise loogika, kontekstmenüü funktsioonid.
 
-Lemmo Lavonen - Selgituste leht, paintis elementide png-d, põhilehel loogikaahela väärtustamise funktsionaalsus. JS on mulle uus, see võttis silme eest kirjuks. Õppisin, et minu rada front end developerini saab olema väga konarlik. Ehk peaks back endile keskenduma.
+Lemmo Lavonen (asdervbn) - Selgituste leht, paintis elementide png-d, põhilehel loogikaahela väärtustamise funktsionaalsus. JS on mulle uus, see võttis silme eest kirjuks. Õppisin, et minu rada front end developerini saab olema väga konarlik. Ehk peaks back endile keskenduma.
 Üldiselt, huvitav oli õppida, kuidas erinevad, kuid omavahel seotud elemendid lehe tööle panevad (s.t. lood html-is mingi elemendi, kujundad seda css-is ja siis lisad js-is funktsionaalsuse).
 ## Ületatud raskused
 U: Raskeks osutus erinevatest andmestruktuuridest andmete kätte saamine.
