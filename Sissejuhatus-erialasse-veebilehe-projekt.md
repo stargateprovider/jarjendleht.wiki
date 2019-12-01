@@ -9,7 +9,8 @@ Kui tekib soov saada natuke sügavam arusaam loogikaahelate olemusest, siis sell
 Kui põhilehel jääb midagi arusaamatuks, leiad loodetavasti küsimusele vastuse sellelt lehelt.
 
 ## Tiimist
-Uku Hannes Arismaa - Leht "Teemakohane videoloeng", põhilehel loogikaelementide joontega ühendamine. Õppisin, et div, see on vägi. 
+Uku Hannes Arismaa - Leht "Teemakohane videoloeng", põhilehel loogikaelementide joontega ühendamine. Õppisin, et div, see on vägi.
+
 Kevin Kekki - JavaScript rockstar. The promised one. Saviour of, at the very least, this project. Claims not to wield divine powers himself, but simply control that which does. Likes wierd fruit.
 
 Lemmo Lavonen - Selgituste leht, põhilehel loogikaahela väärtustamine. JS on mulle uus, see võttis silme eest kirjuks. Õppisin, et minu rada front end developerini saab olema väga konarlik. Ehk peaks back endile keskenduma.
