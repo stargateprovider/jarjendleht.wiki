@@ -9,7 +9,7 @@ Kui tekib soov saada natuke sügavam arusaam loogikaahelate olemusest, siis sell
 Kui põhilehel jääb midagi arusaamatuks, leiad loodetavasti küsimusele vastuse sellelt lehelt.
 
 ## Tiimist
-Uku Hannes Arismaa - 
+Uku Hannes Arismaa - Leht "Teemakohan videoloeng", põhilehel loogikaelementide joontega ühendamine. Õppisin, et div, see on vägi.
 
 Kevin Kekki - 
 
